@@ -46,7 +46,7 @@ admin.site.register(ZomatoRestaurant)
 
 ```
 # OUTPUT
-<img width="1920" height="1080" alt="Screenshot 2026-12-06 171358" src="https://github.com/user-attachments/assets/78044e28-086b-4bb3-a112-58c65c334b0e" />
+<img width="1920" height="1080" alt="Screenshot 2026-12-09 205218" src="https://github.com/user-attachments/assets/bc7e52c4-e7ac-402b-bc8b-d4872723e5a9" />
 
 
 # RESULT
